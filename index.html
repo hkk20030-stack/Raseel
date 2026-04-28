@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجري الإلكتروني | أفضل المنتجات بأفضل الأسعار</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <h1>متجري</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">الرئيسية</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#about">عن المتجر</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="search-box">
+                    <input type="text" placeholder="ابحث عن منتج...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>اكتشف أحدث صيحات الموضة</h2>
+            <p>تسوق الآن واحصل على خصومات تصل إلى 50% على تشكيلة مختارة</p>
+            <a href="#products" class="btn">تسوق الآن</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories container">
+        <div class="section-title">
+            <h2>التصنيفات</h2>
+        </div>
+        <div class="category-grid">
+            <div class="category-item">
+                <i class="fas fa-laptop"></i>
+                <span>إلكترونيات</span>
+            </div>
+            <div class="category-item">
+                <i class="fas fa-tshirt"></i>
+                <span>ملابس</span>
+            </div>
+            <div class="category-item">
+                <i class="fas fa-mobile-alt"></i>
+                <span>جوالات</span>
+            </div>
+            <div class="category-item">
+                <i class="fas fa-watch"></i>
+                <span>ساعات</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products container">
+        <div class="section-title">
+            <h2>منتجاتنا المميزة</h2>
+        </div>
+        <div class="product-grid" id="product-list">
+            <!-- سيتم إضافة المنتجات بواسطة JavaScript -->
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>سلة التسوق</h3>
+            <i class="fas fa-times" id="close-cart"></i>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- عناصر السلة -->
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>الإجمالي:</span>
+                <span id="cart-total">0 ر.س</span>
+            </div>
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>متجري</h3>
+                <p>وجهتك الأولى للتسوق الإلكتروني في المنطقة.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                    <li><a href="#">الشروط والأحكام</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>اشترك في النشرة الإخبارية</h4>
+                <form>
+                    <input type="email" placeholder="بريدك الإلكتروني">
+                    <button type="submit">اشتراك</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; 2026 متجري</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
